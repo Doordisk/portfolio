@@ -1,0 +1,36 @@
+/* Media query for mobile phones and smaller devices */
+@media (max-width: 768px) {
+    /* Adjust navigation container to a vertical stack layout */
+    .nav-container {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .nav-links {
+        gap: 20px;
+    }
+
+    /* Scaling down big titles on mobile devices */
+    .hero-section {
+        padding: 140px 0 60px 0;
+    }
+
+    .hero-title {
+        font-size: 32px;
+    }
+
+    .hero-headline {
+        font-size: 18px;
+    }
+
+    /* Adjust grids to form single-column layouts on narrow viewports */
+    .skills-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .skill-card {
+        padding: 25px;
+    }
+}
